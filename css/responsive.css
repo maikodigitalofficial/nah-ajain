@@ -505,6 +505,10 @@ img {
     margin-bottom: 0;
   }
 
+  .featured .grid .image img {
+    object-position: top;
+  }
+
   .filtered-services {
     padding: 34px var(--space-page);
   }
